@@ -72,15 +72,4 @@
 
 ---
 
-### Featured Projects
-
-| Project | Description |
-| --- | --- |
-| [machinedata-simulator](https://github.com/sathish256/machinedata-simulator) | A Java-based simulator for machine data. |
-| [sapient-coding-excercise](https://github.com/sathish256/sapient-coding-excercise) | Sample project demonstrating coding practices. |
-
-> Pin your strongest repositories on your profile so they show here visually.
-
----
-
 <p align="center"><i>Thanks for stopping by! Feel free to explore my repositories and connect.</i></p>
